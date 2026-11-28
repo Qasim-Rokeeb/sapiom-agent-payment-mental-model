@@ -23,8 +23,6 @@ Other parties named in the documentation:
 - **The merchant**: Sets the prices and the total, and owns the order.
 - **Sapiom**: Keeps each user's cards, checks each purchase, and sends the real card to checkout.
 
-> **Note:** The prompt for this guide asked for Platform, Backend, Agent, and Payment code as roles. Sapiom's "How an agent pays" page describes Backend, Agent, and Payment code as the three parts that hold keys and do work in the purchase flow. "Platform/You" is described separately in the overview. I kept them explicit to avoid inventing a different model.
-
 ## Keys and responsibilities
 
 | Role | Key | Responsibility |
